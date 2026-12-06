@@ -81,4 +81,4 @@ Never jump straight into coding. Follow these 4 steps on every single problem:
 ---
 
 ## 5. Ready? Start Here!
-Open **[DAY 001 - Big-O & What Is a Data Structure](./DAY%20001%20-%20Big-O%20%26%20What%20Is%20a%20Data%20Structure/README.md)** and solve your first 3 problems!
+Open **[DAY 001 - Big-O & What Is a Data Structure](./roadmap/days/DAY%20001%20-%20Big-O%20%26%20What%20Is%20a%20Data%20Structure/README.md)** and solve your first 3 problems!
