@@ -1,23 +1,46 @@
 <div align="center">
-  <h1>🐍 1-Year Python DSA & LeetCode Masterclass (100% Markdown)</h1>
-  <p><strong>A human-paced, beginner-friendly Data Structures & Algorithms curriculum in Python — starting at 1 problem/day for core interview readiness (Days 01–60) and extending across a full 1-year mastery track (Days 61–180).</strong></p>
+  <h1>🐍 Python DSA Mastery (`LEET_CODE` 2.0)</h1>
+  <p><strong>A structured, testable, documented, and interview-oriented Python DSA Learning, Practice, Revision & Interview Preparation Platform (Days 001–180).</strong></p>
 
-  [![Language](https://img.shields.io/badge/Language-Python_3.10%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
-  [![Format](https://img.shields.io/badge/Format-100%25_Markdown-10b981?style=flat-square)]()
-  [![Core Track](https://img.shields.io/badge/Core_Interview-Days_01--60-f59e0b?style=flat-square)](#-part-1-60-day-core-interview-roadmap)
-  [![Extended Track](https://img.shields.io/badge/1--Year_Mastery-Days_61--180-6366f1?style=flat-square)](#-part-2-extended-1-year-mastery-days-61180)
+  [![Python DSA Tests](https://github.com/Shabber10/LEET_CODE/actions/workflows/python-tests.yml/badge.svg)](https://github.com/Shabber10/LEET_CODE/actions/workflows/python-tests.yml)
+  [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+  [![Core Track](https://img.shields.io/badge/Core_Interview-Days_001--060-f59e0b?style=flat-square)](#-part-1-60-day-core-interview-roadmap)
+  [![Extended Track](https://img.shields.io/badge/1--Year_Mastery-Days_061--180-6366f1?style=flat-square)](#-part-2-extended-1-year-mastery-days-61180)
 </div>
 
 ---
 
-## 🌱 Why This Repo Is Built Differently
-1. **100% Markdown (`.md`) Only:** Every concept lesson, intuition breakdown, complexity analysis, and copy-pasteable Python solution lives cleanly inside `.md` files—easy to read right on GitHub.
-2. **Gradual, Realistic Human Pacing:**
-   - **Days 01–14:** Strictly **1 Easy/Medium problem per day** so beginners build confidence without burnout.
-   - **Days 15–60:** Gradually scales to **1–2 problems/day** covering every core interview pattern.
-   - **Days 61–180 (Months 3–12):** Alternates **new advanced topics** with **spaced-repetition review days** so you actually retain what you learn over a full year.
+## 📌 About the Project
 
-👉 **New to DSA?** Start by reading **[BASICS_START_HERE.md](./BASICS_START_HERE.md)** before opening Day 01.
+**LEET_CODE 2.0** combines two complementary formats:
+1. **Classroom-Style Daily Curriculum (`DAY 001`–`DAY 180`):** Plain-English explanations, real-world analogies, visual diagrams, Brute Force vs. Optimal dry runs, and interview Q&A.
+2. **Executable & Tested Python Library (`solutions/` + `tests/`):** Clean, type-hinted Python solutions, reusable data structures from scratch (`solutions/data_structures/`), automated `pytest` verification, `ruff` linting, and GitHub Actions CI.
+
+👉 **New to DSA?** Start by reading **[BASICS_START_HERE.md](./BASICS_START_HERE.md)**, **[docs/PYTHON_DSA_GUIDE.md](./docs/PYTHON_DSA_GUIDE.md)**, and **[docs/COMPLEXITY_GUIDE.md](./docs/COMPLEXITY_GUIDE.md)**.
+
+---
+
+## 🧭 Platform Navigation
+
+| Area | Purpose | Link |
+|---|---|---|
+| **Pattern & Topic Index** | Find problems by pattern (Two Pointers, Sliding Window, DP, Graphs…) | [docs/PATTERN_CHEATSHEET.md](./docs/PATTERN_CHEATSHEET.md) |
+| **Executable Solutions** | Tested Python solutions (`easy/`, `medium/`, `hard/`) + DS library | [solutions/](./solutions) |
+| **Complexity & Python Guides** | Big-O reference, Python internals, and hidden `O(n²)` traps | [docs/COMPLEXITY_GUIDE.md](./docs/COMPLEXITY_GUIDE.md) |
+| **Progress & Revision System** | Honest status tracker, mistake journal, and R1–R5 spaced repetition | [progress/PROGRESS.md](./progress/PROGRESS.md) |
+| **Interview Preparation** | Timed targets and 5-step interview communication script | [docs/INTERVIEW_GUIDE.md](./docs/INTERVIEW_GUIDE.md) |
+
+---
+
+## 🧪 Running Tests & Quality Checks Locally
+
+```bash
+pip install -r requirements-dev.txt
+pytest -q
+ruff check .
+python scripts/validate_solutions.py
+```
 
 ---
 
@@ -29,7 +52,14 @@ flowchart LR
     P1 --> P2["Phase 2 (Days 15-30)\nWindow, Stack & Search"]
     P2 --> P3["Phase 3 (Days 31-60)\nTrees, Heaps, Graphs & 1D DP"]
     P3 --> P4["Extended Track (Days 61-180)\nMonths 3-12 Mastery + Review"]
+    P3 --> Exec["solutions/ + tests/\nExecutable Python + Pytest CI"]
 ```
+
+---
+
+## 🤝 Contributing & License
+- See **[CONTRIBUTING.md](./CONTRIBUTING.md)** and **[CHANGELOG.md](./CHANGELOG.md)**.
+- Released under the **[MIT License](./LICENSE)**.
 
 ---
 
