@@ -1,5 +1,8 @@
 # ⚡ Day 056 Memory Shortcuts: Bit Manipulation II
 
 - **One-Line Rule:** Compute `dp[i] = dp[i >> 1] + (i & 1)` for Counting Bits in O(n).
-- **Check Constraints First:** If `n <= 10^5`, avoid O(n²) nested loops.
-- **Checklist Before Submit:** Empty input? Single element? Duplicates? Negative numbers?
+- **Target Complexity:** Time `O(n)`, Space `O(1)`
+- **Pre-Submit Checklist:**
+  - Did I handle empty / single-element inputs?
+  - Are my loop bounds off-by-one safe?
+  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
