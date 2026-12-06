@@ -1,8 +1,15 @@
-# ⚡ Day 120 Memory Shortcuts: Spaced Repetition & Deep Review (Trapping Rain Water)
+# ⚡ Day 120 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Re-solve `42. Trapping Rain Water` from scratch without looking at notes, and write down edge cases.
-- **Target Complexity:** Time `O(V + E)`, Space `O(V)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Re-solve `42. Trapping Rain Water` from scratch without looking at notes, and write down edge cases.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(n)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why do we check `if need in seen:` BEFORE `seen[num] = i`?**
+- *Answer:* So we don't accidentally match an element with itself when `target = 2 * num`.
+
+**Q2. Can we use a `set` instead of a `dict` here?**
+- *Answer:* Only if we just need `True/False`. Because we need the *index*, we must store `{value: index}` in a `dict`.

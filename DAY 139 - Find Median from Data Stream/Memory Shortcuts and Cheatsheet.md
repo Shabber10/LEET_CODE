@@ -1,8 +1,12 @@
-# ⚡ Day 139 Memory Shortcuts: Find Median from Data Stream
+# ⚡ Day 139 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
-- **Target Complexity:** Time `O(n) or O(n log n)`, Space `O(1) to O(n)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n log k)`
+- **Optimal Space:** `O(k)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. How do you make a Max-Heap in Python?**
+- *Answer:* Python's `heapq` only has a min-heap, so push `-val` and negate again when popping (`-heapq.heappop(h)`).

@@ -1,8 +1,15 @@
-# ⚡ Day 010 Memory Shortcuts: Grouping with Hash Maps
+# ⚡ Day 010 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Use `collections.defaultdict(list)` keyed by sorted word or 26-char count tuple.
-- **Target Complexity:** Time `O(n) or O(n log n)`, Space `O(1) to O(n)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Use `collections.defaultdict(list)` keyed by sorted word or 26-char count tuple.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(1) (at most 26 lowercase letters)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why is `Counter(s) == Counter(t)` faster than `sorted(s) == sorted(t)`?**
+- *Answer:* Counting takes `O(n)` time with no sorting, whereas `sorted()` takes `O(n log n)`.
+
+**Q2. What if strings contain Unicode characters instead of just `a-z`?**
+- *Answer:* Space complexity becomes `O(k)` where `k` is the number of unique characters (up to `O(n)`).

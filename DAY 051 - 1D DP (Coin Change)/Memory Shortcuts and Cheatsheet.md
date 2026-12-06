@@ -1,8 +1,12 @@
-# ⚡ Day 051 Memory Shortcuts: 1D DP (Coin Change)
+# ⚡ Day 051 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Initialize `dp = [float('inf')] * (amount + 1)` with `dp[0] = 0`.
-- **Target Complexity:** Time `O(states * transition)`, Space `O(states)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Initialize `dp = [float('inf')] * (amount + 1)` with `dp[0] = 0`.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(n) (or `O(1)` with 2 rolling vars)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. What is the easiest way for a beginner to write DP?**
+- *Answer:* Always write **Top-Down Recursion + `@cache`** first; only convert to a `dp[]` loop if needed.

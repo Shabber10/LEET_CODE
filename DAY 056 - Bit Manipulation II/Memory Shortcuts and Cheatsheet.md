@@ -1,8 +1,12 @@
-# ⚡ Day 056 Memory Shortcuts: Bit Manipulation II
+# ⚡ Day 056 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Compute `dp[i] = dp[i >> 1] + (i & 1)` for Counting Bits in O(n).
-- **Target Complexity:** Time `O(n)`, Space `O(1)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Compute `dp[i] = dp[i >> 1] + (i & 1)` for Counting Bits in O(n).
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(1)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. What does `n & (n - 1)` do?**
+- *Answer:* It clears the lowest set `1`-bit in `n`—used to count 1-bits and check powers of 2.

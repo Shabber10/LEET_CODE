@@ -1,8 +1,12 @@
-# ⚡ Day 137 Memory Shortcuts: Median of Two Sorted Arrays
+# ⚡ Day 137 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
-- **Target Complexity:** Time `O(n) or O(n log n)`, Space `O(1) to O(n)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(log n)`
+- **Optimal Space:** `O(1)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why write `left + (right - left) // 2` instead of `(left + right) // 2`?**
+- *Answer:* In Python ints don't overflow, but it's a great habit for Java/C++ interviews where `left + right` can overflow 32-bit int.

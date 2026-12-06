@@ -1,8 +1,12 @@
-# ⚡ Day 046 Memory Shortcuts: Topological Sort (Course Schedule)
+# ⚡ Day 046 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Track `indegree` counts and process 0-indegree nodes with a `deque`.
-- **Target Complexity:** Time `O(V + E)`, Space `O(V)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Track `indegree` counts and process 0-indegree nodes with a `deque`.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(rows * cols)`
+- **Optimal Space:** `O(rows * cols)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. In BFS, should I add `(r, c)` to `visited` when pushing or when popping?**
+- *Answer:* Always **when pushing**! Otherwise the same cell can be pushed multiple times by neighbors.

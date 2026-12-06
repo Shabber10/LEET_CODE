@@ -1,8 +1,12 @@
-# ⚡ Day 111 Memory Shortcuts: N-Queens (Hard Backtracking)
+# ⚡ Day 111 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
-- **Target Complexity:** Time `O(n * 2^n) or O(n * n!)`, Space `O(n) recursion depth`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Take your time on this extended topic. Read the problem, trace 2 examples on paper, and review complexity.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n * 2^n)`
+- **Optimal Space:** `O(n) recursion stack`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why `res.append(path[:])` instead of `res.append(path)`?**
+- *Answer:* `path` is mutated in-place; without `path[:]` every entry in `res` points to the same final empty list `[]`.

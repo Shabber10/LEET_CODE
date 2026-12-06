@@ -1,8 +1,12 @@
-# ⚡ Day 090 Memory Shortcuts: Spaced Repetition & Deep Review (Design Twitter (Design + Heap))
+# ⚡ Day 090 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Re-solve `355. Design Twitter` from scratch without looking at notes, and write down edge cases.
-- **Target Complexity:** Time `O(n log k)`, Space `O(k)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Re-solve `355. Design Twitter` from scratch without looking at notes, and write down edge cases.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n log k)`
+- **Optimal Space:** `O(k)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. How do you make a Max-Heap in Python?**
+- *Answer:* Python's `heapq` only has a min-heap, so push `-val` and negate again when popping (`-heapq.heappop(h)`).

@@ -1,8 +1,12 @@
-# ⚡ Day 045 Memory Shortcuts: Border DFS & Water Flow
+# ⚡ Day 045 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Start DFS from ocean borders inward instead of from every cell outward.
-- **Target Complexity:** Time `O(V + E)`, Space `O(V)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Start DFS from ocean borders inward instead of from every cell outward.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(rows * cols)`
+- **Optimal Space:** `O(rows * cols)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. In BFS, should I add `(r, c)` to `visited` when pushing or when popping?**
+- *Answer:* Always **when pushing**! Otherwise the same cell can be pushed multiple times by neighbors.

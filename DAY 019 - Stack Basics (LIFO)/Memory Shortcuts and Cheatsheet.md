@@ -1,8 +1,12 @@
-# ⚡ Day 019 Memory Shortcuts: Stack Basics (LIFO)
+# ⚡ Day 019 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Use a Python `list` with `append()` and `pop()`; map closing brackets to opening ones.
-- **Target Complexity:** Time `O(n)`, Space `O(n)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Use a Python `list` with `append()` and `pop()`; map closing brackets to opening ones.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(n)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why check `if not stack:` before `stack.pop()`?**
+- *Answer:* If the string starts with `')'`, calling `pop()` on an empty list raises `IndexError`.

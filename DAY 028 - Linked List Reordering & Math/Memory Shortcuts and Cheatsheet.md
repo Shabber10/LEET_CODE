@@ -1,8 +1,12 @@
-# ⚡ Day 028 Memory Shortcuts: Linked List Reordering & Math
+# ⚡ Day 028 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Find midpoint with slow/fast, reverse second half, and merge alternatingly.
-- **Target Complexity:** Time `O(n)`, Space `O(1)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Find midpoint with slow/fast, reverse second half, and merge alternatingly.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(1)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why use `dummy = ListNode(0, head)`?**
+- *Answer:* Whenever the head node itself might be deleted or moved, `dummy.next` safely tracks the new head.

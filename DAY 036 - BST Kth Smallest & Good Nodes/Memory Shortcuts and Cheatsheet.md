@@ -1,8 +1,12 @@
-# ⚡ Day 036 Memory Shortcuts: BST Kth Smallest & Good Nodes
+# ⚡ Day 036 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Inorder traversal of a BST visits nodes in sorted ascending order.
-- **Target Complexity:** Time `O(n)`, Space `O(h) DFS / O(w) BFS`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Inorder traversal of a BST visits nodes in sorted ascending order.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(h) (height of tree)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. When should I pick BFS over DFS on a tree?**
+- *Answer:* Use **BFS** (`deque`) when the problem mentions *levels*, *right side view*, or *minimum depth*.

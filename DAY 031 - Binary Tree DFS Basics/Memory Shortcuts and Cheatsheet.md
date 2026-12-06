@@ -1,8 +1,12 @@
-# ⚡ Day 031 Memory Shortcuts: Binary Tree DFS Basics
+# ⚡ Day 031 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Solve recursively for `root.left` and `root.right`, then combine at `root`.
-- **Target Complexity:** Time `O(n)`, Space `O(h) DFS / O(w) BFS`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Solve recursively for `root.left` and `root.right`, then combine at `root`.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(h) (height of tree)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. When should I pick BFS over DFS on a tree?**
+- *Answer:* Use **BFS** (`deque`) when the problem mentions *levels*, *right side view*, or *minimum depth*.

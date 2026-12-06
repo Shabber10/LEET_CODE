@@ -1,8 +1,12 @@
-# ⚡ Day 005 Memory Shortcuts: In-Place Array Pointers
+# ⚡ Day 005 - Memory Shortcuts & Interview Q&A
 
-- **One-Line Rule:** Use a slow `write` pointer to overwrite non-zero elements in-place with O(1) space.
-- **Target Complexity:** Time `O(n) or O(n log n)`, Space `O(1) to O(n)`
-- **Pre-Submit Checklist:**
-  - Did I handle empty / single-element inputs?
-  - Are my loop bounds off-by-one safe?
-  - Did I avoid `O(n²)` operations like `x in list` or `list.pop(0)` inside loops?
+## 1. One-Line Memory Hook
+> Use a slow `write` pointer to overwrite non-zero elements in-place with O(1) space.
+
+## 2. Complexity Snapshot
+- **Optimal Time:** `O(n)`
+- **Optimal Space:** `O(1)`
+
+## 3. Interview Q&A (Self-Check)
+**Q1. Why does opposite-end Two Pointers require a sorted array?**
+- *Answer:* Sorting guarantees that moving `left` right increases the sum and moving `right` left decreases it.
