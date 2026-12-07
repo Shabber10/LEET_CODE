@@ -1,39 +1,71 @@
 <div align="center">
-  <h1>🐍 Python DSA Mastery (`LEET_CODE` 2.0)</h1>
-  <p><strong>A structured, testable, documented, and interview-oriented Python DSA Learning, Practice, Revision & Interview Preparation Platform (Days 001–180).</strong></p>
+  <h1>🐍 Python DSA & LeetCode Mastery</h1>
+  <p><strong>A structured Python DSA learning roadmap with explanations, executable solutions, tests, and interview preparation.</strong></p>
 
   [![Python DSA Tests](https://github.com/Shabber10/LEET_CODE/actions/workflows/python-tests.yml/badge.svg)](https://github.com/Shabber10/LEET_CODE/actions/workflows/python-tests.yml)
+  [![GitHub stars](https://img.shields.io/github/stars/Shabber10/LEET_CODE?style=flat-square&color=f59e0b)](https://github.com/Shabber10/LEET_CODE/stargazers)
+  [![GitHub forks](https://img.shields.io/github/forks/Shabber10/LEET_CODE?style=flat-square&color=3b82f6)](https://github.com/Shabber10/LEET_CODE/network/members)
   [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
   [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
-  [![Core Track](https://img.shields.io/badge/Core_Interview-Days_001--060-f59e0b?style=flat-square)](#-part-1-60-day-core-interview-roadmap)
-  [![Extended Track](https://img.shields.io/badge/1--Year_Mastery-Days_061--180-6366f1?style=flat-square)](#-part-2-extended-1-year-mastery-days-61180)
+
+  <br/>
+  <img src="./assets/social-preview.png" alt="Python DSA & LeetCode Mastery Banner" width="820"/>
 </div>
 
 ---
 
-## 📌 About the Project
+## ✨ Why This Repository?
 
-**LEET_CODE 2.0** combines two complementary formats:
-1. **Classroom-Style Daily Curriculum (`DAY 001`–`DAY 180`):** Plain-English explanations, real-world analogies, visual diagrams, Brute Force vs. Optimal dry runs, and interview Q&A.
-2. **Executable & Tested Python Library (`solutions/` + `tests/`):** Clean, type-hinted Python solutions, reusable data structures from scratch (`solutions/data_structures/`), automated `pytest` verification, `ruff` linting, and GitHub Actions CI.
-
-👉 **New to DSA?** Start by reading **[BASICS_START_HERE.md](./BASICS_START_HERE.md)**, **[docs/PYTHON_DSA_GUIDE.md](./docs/PYTHON_DSA_GUIDE.md)**, and **[docs/COMPLEXITY_GUIDE.md](./docs/COMPLEXITY_GUIDE.md)**.
+Most LeetCode repos are just folders of uncommented answers. **LEET_CODE** is built for **learning, retention, and technical interviews**:
+- **Gradual Beginner Pacing:** Starts at **1 problem/day** (Days 001–014) with real-world analogies and dry-run tables, then scales into a full **180-day curriculum**.
+- **Executable & Tested Python:** Every solution in `solutions/` has type hints, complexity docstrings, and automated `pytest` + `ruff` verification in CI.
+- **Reusable Data Structures:** Clean implementations from scratch (`LinkedList`, `Stack`, `Queue`, `BinaryTree`, `Trie`, `UnionFind`, `MinHeap`) in [`solutions/data_structures/`](./solutions/data_structures).
+- **Revision & Interview System:** Includes a spaced-repetition log (`R1`–`R5`), mistake journal, and 5-step interview communication guide.
 
 ---
 
-## 🧭 Platform Navigation
+## 🧭 Quick Navigation
 
-| Area | Purpose | Link |
+| Section | What You'll Find | Link |
 |---|---|---|
-| **Pattern & Topic Index** | Find problems by pattern (Two Pointers, Sliding Window, DP, Graphs…) | [docs/PATTERN_CHEATSHEET.md](./docs/PATTERN_CHEATSHEET.md) |
+| **Start Here** | Big-O basics, Python `list`/`dict`/`set` internals, 4-step method | [BASICS_START_HERE.md](./BASICS_START_HERE.md) |
+| **Pattern Index** | Jump to problems by pattern (Sliding Window, Two Pointers, DP, Graphs…) | [docs/PATTERN_CHEATSHEET.md](./docs/PATTERN_CHEATSHEET.md) |
 | **Executable Solutions** | Tested Python solutions (`easy/`, `medium/`, `hard/`) + DS library | [solutions/](./solutions) |
-| **Complexity & Python Guides** | Big-O reference, Python internals, and hidden `O(n²)` traps | [docs/COMPLEXITY_GUIDE.md](./docs/COMPLEXITY_GUIDE.md) |
-| **Progress & Revision System** | Honest status tracker, mistake journal, and R1–R5 spaced repetition | [progress/PROGRESS.md](./progress/PROGRESS.md) |
-| **Interview Preparation** | Timed targets and 5-step interview communication script | [docs/INTERVIEW_GUIDE.md](./docs/INTERVIEW_GUIDE.md) |
+| **Test Suite** | Unit & edge-case tests powered by `pytest` | [tests/](./tests) |
+| **Progress & Revision** | Honest status tracker, mistake journal, R1–R5 spaced repetition | [progress/PROGRESS.md](./progress/PROGRESS.md) |
+| **Interview Guide** | Timed targets & communication script | [docs/INTERVIEW_GUIDE.md](./docs/INTERVIEW_GUIDE.md) |
 
 ---
 
-## 🧪 Running Tests & Quality Checks Locally
+## 📖 Sample Lesson: `1. Two Sum` (Brute Force → Hash Map)
+
+> From **[DAY 003](./roadmap/days/DAY%20003%20-%20Hash%20Maps%20%26%20The%20Complement%20Pattern/README.md)** and [`solutions/easy/0001_two_sum.py`](./solutions/easy/0001_two_sum.py):
+
+| Approach | Time | Space | Idea |
+|---|---|---|---|
+| **Brute Force** | `O(n²)` | `O(1)` | Nested loops checking every pair `(i, j)` |
+| **Hash Map (Optimal)** | `O(n)` avg | `O(n)` | Store `{value: index}`; check if `target - num` is already seen |
+
+**Dry Run (`nums = [2, 7, 11, 15]`, `target = 9`):**
+| Step | `num` | `complement = 9 - num` | `seen` dict | Action |
+|---|---|---|---|---|
+| 1 | `2` | `7` | `{2: 0}` | Store `2` |
+| 2 | `7` | `2` | `{2: 0}` | Found `2` at index `0` → return `[0, 1]` |
+
+```python
+def two_sum(nums: list[int], target: int) -> list[int]:
+    seen: dict[int, int] = {}
+    for idx, num in enumerate(nums):
+        complement = target - num
+        if complement in seen:
+            return [seen[complement], idx]
+        seen[num] = idx
+    return []
+```
+
+---
+
+## 🧪 Run Tests & Checks Locally
 
 ```bash
 pip install -r requirements-dev.txt
@@ -44,22 +76,11 @@ python scripts/validate_solutions.py
 
 ---
 
-## 🗺️ Learning Architecture
+## 🤝 Contribute & Support
 
-```mermaid
-flowchart LR
-    Basics["BASICS_START_HERE.md\n(Big-O & Python Internals)"] --> P1["Phase 1 (Days 01-14)\n1 Problem/Day Foundations"]
-    P1 --> P2["Phase 2 (Days 15-30)\nWindow, Stack & Search"]
-    P2 --> P3["Phase 3 (Days 31-60)\nTrees, Heaps, Graphs & 1D DP"]
-    P3 --> P4["Extended Track (Days 61-180)\nMonths 3-12 Mastery + Review"]
-    P3 --> Exec["solutions/ + tests/\nExecutable Python + Pytest CI"]
-```
-
----
-
-## 🤝 Contributing & License
-- See **[CONTRIBUTING.md](./CONTRIBUTING.md)** and **[CHANGELOG.md](./CHANGELOG.md)**.
-- Released under the **[MIT License](./LICENSE)**.
+- Want to add a missing Python solution, edge-case test, or diagram? Check **[CONTRIBUTING.md](./CONTRIBUTING.md)** and our `good first issue` tickets!
+- Released under the **[MIT License](./LICENSE)** (see **[CHANGELOG.md](./CHANGELOG.md)**).
+- ⭐ **If this roadmap or test suite helped you learn Python DSA, consider starring the repo so other learners can find it!**
 
 ---
 
